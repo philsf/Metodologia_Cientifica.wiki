@@ -1,4 +1,4 @@
-# Metodologia Científica
+# INTO
 
 Este é o repositório da disciplina de Metodologia Científica do professor Felipe Figueiredo.
 
